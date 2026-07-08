@@ -1,0 +1,39 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: contentscript-backend
+    expose:
+      - "8000"
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:////app/data/app.db
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+      - DEEPSEEK_BASE_URL=https://api.deepseek.com
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - CORS_ORIGIN=https://content.richardtandean.my.id,http://localhost:3000
+      - ENVIRONMENT=production
+    volumes:
+      - ./backend/data:/app/data
+    restart: unless-stopped
+    mem_limit: 512m
+    cpus: "1.0"
+    networks:
+      - contentscript-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ""
+    container_name: contentscript-frontend
+    expose:
+      - "3000"
+    restart: unless-stopped
+    networks:
+      - contentscript-network
+
+networks:
+  contentscript-network:
+    external: true

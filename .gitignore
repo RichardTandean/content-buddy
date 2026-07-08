@@ -1,0 +1,20 @@
+# env files (secrets)
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+backend/.venv/
+backend/data/
+backend/app/__pycache__/
+
+# node
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# misc
+.DS_Store

@@ -1,0 +1,59 @@
+HOOK
+
+Scene 1
+(Visual: lo pegang HP, layar saham merah)
+"Lo pikir investasi reksadana aman?"
+
+Scene 2
+(Visual: grafik portofolio anjlok 30%)
+"Tahun lalu gue rugi 30 juta gara-gara satu kesalahan."
+
+Scene 3
+(Visual: muka lo nyesel, tangan nutup muka)
+"Dan gue yakin, lo lagi melakukan kesalahan yang sama."
+
+FORESHADOW
+
+Scene 4
+(Visual: notes "3 kesalahan investor pemula")
+"Gue bakal bocorin 3 kesalahan yang bikin pemula bangkrut."
+
+BODY
+
+Scene 5
+(Visual: orang panik beli karena media massa)
+"Pertama: lo beli karena FOMO."
+
+Scene 6
+(Visual: layar TikTok influencer crypto)
+"Influencer bilang naik, lo langsung all-in."
+
+Scene 7
+(Visual: grafik turun setelah lo masuk)
+"Padahal mereka udah cuan duluan, lo doang yang nyangkut."
+
+Scene 8
+(Visual: kalkulator nunjukin biaya 2%)
+"Kedua: lo gak ngitung biaya."
+
+Scene 9
+(Visual: 2% per tahun terlihat kecil)
+"Biaya 2% kelihatan kecil. Tapi 30 tahun? Setengah cuan lo ilang."
+
+Scene 10
+(Visual: lo terbang naik garuda saham)
+"Ketiga: lo gak diversifikasi."
+
+Scene 11
+(Visual: telur dalam satu keranjang pecah)
+"All-in di satu instrumen sama aja taruh telur di satu keranjang."
+
+ENDING
+
+Scene 12
+(Visual: lo senyum tipis, pegang notebook)
+"Hindari 3 ini, return lo bakal naik 40% per tahun."
+
+Scene 13
+(Visual: lo tunjuk kamera)
+"Yang lain pengen tau? Komen 'next' — gue bikin part 2."
